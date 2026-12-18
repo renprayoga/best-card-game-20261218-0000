@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcel &amp; Postmark — a sorting-office card duel</title>
+<link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-stamp">✉</span> PARCEL <em>&amp;</em> POSTMARK</div>
+    <div id="round-banner">Round 1 · Sorting Office Duel</div>
+    <div class="top-actions">
+      <button id="btn-sound" title="Toggle sound (M)">🔊 Sound</button>
+      <button id="btn-help" title="How to play (H)">? Rules</button>
+      <button id="btn-restart" title="Restart duel (R)">↻ Restart</button>
+    </div>
+  </header>
+
+  <main id="table">
+    <section id="rival-zone" class="zone">
+      <div class="duelist" id="rival-panel"></div>
+      <div class="hand-row" id="rival-hand" aria-label="Postmaster hand"></div>
+      <div class="intent" id="rival-intent"></div>
+    </section>
+
+    <section id="lanes" aria-label="Delivery routes"></section>
+
+    <section id="player-zone" class="zone">
+      <div class="duelist" id="player-panel"></div>
+      <div id="combo-meter"></div>
+      <div class="hand-row" id="player-hand" aria-label="Your hand"></div>
+    </section>
+    <div id="action-bar">
+      <div id="hint">Pick a card, then a glowing route slot. Keys 1–8 pick, Q/W/E deliver, Space ends turn.</div>
+      <button id="btn-end-turn">End Turn ⏎</button>
+    </div>
+
+    <div id="log" aria-live="polite"></div>
+    <div id="toast"></div>
+  </main>
+
+  <div id="overlay"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
